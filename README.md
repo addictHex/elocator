@@ -1,5 +1,3 @@
-# 816Locator
-
 
 
 ## Getting started
